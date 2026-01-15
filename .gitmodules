@@ -1,0 +1,6 @@
+[submodule "frontend_2.0"]
+	path = frontend_2.0
+	url = https://github.com/Nokesh11/frontend-Trello-2.0.git
+[submodule "backend_2.0"]
+	path = backend_2.0
+	url = https://github.com/Nokesh11/backend-Trello-2.0.git
